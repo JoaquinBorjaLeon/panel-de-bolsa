@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f4f5f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0e11" media="(prefers-color-scheme: dark)">
+<title>Bolsa</title>
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<!-- Añadida a la pantalla de inicio del iPhone o el iPad, se abre como una app, sin las barras de Safari -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bolsa">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="home" href="#/"><svg class="logo" viewBox="0 0 18 18" aria-hidden="true"><rect class="r" x="1.5" y="9" width="4" height="7.5" rx="1"/><rect class="a" x="7" y="5.5" width="4" height="11" rx="1"/><rect class="g" x="12.5" y="2" width="4" height="14.5" rx="1"/></svg>Bolsa</a>
+  <form id="search" role="search" autocomplete="off">
+    <input id="q" type="search" placeholder="Busca una acción" aria-label="Busca una acción por nombre o símbolo" title="Busca por nombre o símbolo. Atajo: tecla /" autocapitalize="off" autocorrect="off" spellcheck="false">
+    <ul id="suggestions" hidden></ul>
+  </form>
+  <button type="button" id="lock" class="lock" hidden aria-label="Contraseña y sincronización" title="Contraseña y sincronización"></button>
+</header>
+<main id="app"></main>
+<footer>
+  <p>Los colores resumen indicadores técnicos. No son una recomendación de compra o venta. Precios de Yahoo Finance, que pueden llegar con retraso, y volumen de opciones de la OCC del último día de mercado.</p>
+  <p>Gráficos: TradingView Lightweight Charts™, Copyright (c) 2026 TradingView, Inc. <a href="https://www.tradingview.com/" target="_blank" rel="noopener">tradingview.com</a></p>
+  <p><button type="button" id="estado" class="linkish">Comprobar las fuentes de datos</button></p>
+</footer>
+<script src="vendor/lightweight-charts.standalone.production.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

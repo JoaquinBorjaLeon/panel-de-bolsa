@@ -1,0 +1,7 @@
+node_modules
+.wrangler
+.vercel
+.datos
+# Contraseñas y ajustes locales: nunca se suben
+.dev.vars*
+.env*

@@ -1,0 +1,27 @@
+# Cloudflare. Aquí no hay ninguna dirección: cada uno pone la suya en el panel de Cloudflare
+# (el Worker > Settings > Domains & Routes > Add > Custom Domain), y así no queda en el código.
+# Con workers_dev = false, Cloudflare no toca en cada publicación lo que pongas allí.
+# Sin dominio propio, cambia workers_dev a true y tendrás una dirección gratuita que acaba en workers.dev
+name = "panel-bolsa"
+main = "src/cloudflare.js"
+compatibility_date = "2026-06-01"
+workers_dev = false
+preview_urls = false
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+# Registro de consultas y errores, en el panel del Worker panel-bolsa en Cloudflare
+[observability]
+enabled = true
+
+# Los ajustes sincronizados viven en un Durable Object (gratis en el plan Free)
+[[durable_objects.bindings]]
+name = "AJUSTES"
+class_name = "Ajustes"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Ajustes"]

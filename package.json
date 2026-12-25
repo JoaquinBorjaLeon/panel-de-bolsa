@@ -1,0 +1,17 @@
+{
+  "name": "panel-bolsa",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "red": "node server.js --red",
+    "clave": "node clave.js",
+    "demo": "node dev/serve.js",
+    "test": "node --test test/panel.test.js test/server.test.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "^4.176.0" }
+}
