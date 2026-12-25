@@ -194,3 +194,9 @@ Para cambiar de fuente solo hay que tocar `src/worker.js` y `public/data.js`.
 | `public/panel.js`, `public/indicators.js` | La tabla y sus reglas de color |
 | `public/chart.js`, `public/library.js` | El gráfico y su catálogo de indicadores |
 | `public/math.js`, `public/data.js`, `public/config.js` | Cálculos, datos y umbrales |
+
+## Licencia
+
+El código tiene licencia MIT ([LICENSE](LICENSE)): puedes usarlo, copiarlo, cambiarlo y repartirlo, también en proyectos de pago, siempre que mantengas el aviso de copyright y el texto de la licencia. Se entrega tal cual, sin garantías.
+
+La licencia cubre el código, no los datos: lo que pone en [Si la usa otra persona](#si-la-usa-otra-persona) sigue valiendo. La librería de gráficos de `public/vendor` es de TradingView y tiene su propia licencia, Apache 2.0. Pide mantener su aviso y el enlace a tradingview.com que ya enseña la web, al pie de la página.
