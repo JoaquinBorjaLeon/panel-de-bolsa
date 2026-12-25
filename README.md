@@ -14,8 +14,8 @@ Los cálculos se hacen en el dispositivo desde el que miras, y solo se piden dat
 Necesitas [Git](https://git-scm.com) y [Node.js](https://nodejs.org) 20 o superior. No hay que instalar nada más.
 
 ```
-git clone <dirección-del-repositorio>
-cd panel-bolsa
+git clone <dirección-del-repositorio> panel-de-bolsa
+cd panel-de-bolsa
 npm start
 ```
 
